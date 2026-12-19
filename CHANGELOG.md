@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1.0.20261219.0
+
+- Publish the package header version to ELPA. Users with timestamp versions
+  can migrate with `make install-emacs` or reinstall the theme once.
+
 ## 1.1.1
 
 - Fix corrupted `hl-dark` hex value caused by unscoped version bump

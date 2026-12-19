@@ -5,3 +5,5 @@
 .cask
 *.~undo-tree~
 *.el#
+
+/dist/
